@@ -1,0 +1,56 @@
+{
+  "project_name": "Acted Multimodal Emotion Recognition & CREMA-D Rater Agreement Analysis",
+  "random_seed": 42,
+  "n_splits": 5,
+  "common_emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "neutral",
+    "sadness"
+  ],
+  "cremad_emotion_map": {
+    "ANG": "anger",
+    "DIS": "disgust",
+    "FEA": "fear",
+    "HAP": "happiness",
+    "NEU": "neutral",
+    "SAD": "sadness"
+  },
+  "ravdess_emotion_map": {
+    "01": "neutral",
+    "03": "happiness",
+    "04": "sadness",
+    "05": "anger",
+    "06": "fear",
+    "07": "disgust"
+  },
+  "ravdess_allowed_channel": "01",
+  "audio": {
+    "sample_rate": 16000,
+    "duration_sec": 3.0,
+    "n_mels": 64,
+    "n_fft": 1024,
+    "hop_length": 256,
+    "fmin": 20,
+    "fmax": 8000,
+    "cache_dtype": "float16"
+  },
+  "video": {
+    "num_frames": 5,
+    "image_size": 224,
+    "backbone": "mobilenet_v3_small",
+    "embedding_dim": 576,
+    "cache_dtype": "float16"
+  },
+  "paths": {
+    "cremad_raw": "data/raw/CREMA-D",
+    "ravdess_raw": "data/raw/RAVDESS",
+    "processed_dir": "data/processed",
+    "features_dir": "artifacts/features",
+    "models_dir": "artifacts/models",
+    "predictions_dir": "artifacts/predictions",
+    "reports_dir": "reports"
+  }
+}
