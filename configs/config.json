@@ -44,6 +44,18 @@
     "embedding_dim": 576,
     "cache_dtype": "float16"
   },
+  "training": {
+    "inner_val_splits": 5,
+    "audio": {
+      "batch_size": 64,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "max_epochs": 40,
+      "patience": 8,
+      "dropout": 0.3,
+      "spec_augment": {"freq_mask": 8, "time_mask": 20}
+    }
+  },
   "paths": {
     "cremad_raw": "data/raw/CREMA-D",
     "ravdess_raw": "data/raw/RAVDESS",
